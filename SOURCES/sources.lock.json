@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libecap-1.0.1.tar.gz",
+      "gost12": "fea761b51e0a450c766842afedce383d0eeb0063de5760e096f0f5230a413562",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libecap-1.0.1.tar.gz",
+      "remote_url": "http://www.e-cap.org/archive/libecap-1.0.1.tar.gz",
+      "sha256": "7c166d997a079110dcc55e9b81eb70b4d73c08b2bcb986fa81bbf78bb62ec8f4",
+      "size": 339799,
+      "token": "http://www.e-cap.org/archive/libecap-1.0.1.tar.gz",
+      "wanted": "libecap-1.0.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libecap",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.0.1-1",
+    "name": "libecap",
+    "release": "1",
+    "version": "1.0.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libecap.spec",
+    "gost12": "09d3a914310c1b59ee645a9bb0d1c71a4864bc462a8066d3796a3e8ef333d891",
+    "preprocessed_sha256": "31675a035cbe64386b15d42515fa469bec9be8ad877f26d9e88480ac2d59834a",
+    "sha256": "577fc919a841fb2086d791058480534df82777c081b2edf08e61a1d4358d4b31"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libecap:libecap:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "libecap = 1.0.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libecap@1.0.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7dc87a8e50170c4ceff386b21d251f1e72745fcdb3b5f441031890180f100a22",
+  "metadata_format": 2,
+  "package_dir": "libecap",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libecap.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libecap-1.0.1.tar.gz",
+        "gost12": "fea761b51e0a450c766842afedce383d0eeb0063de5760e096f0f5230a413562",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libecap-1.0.1.tar.gz",
+        "remote_url": "http://www.e-cap.org/archive/libecap-1.0.1.tar.gz",
+        "sha256": "7c166d997a079110dcc55e9b81eb70b4d73c08b2bcb986fa81bbf78bb62ec8f4",
+        "size": 339799,
+        "token": "http://www.e-cap.org/archive/libecap-1.0.1.tar.gz",
+        "wanted": "libecap-1.0.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.0.1-1",
+    "gost12": "09d3a914310c1b59ee645a9bb0d1c71a4864bc462a8066d3796a3e8ef333d891",
+    "license": "BSD",
+    "name_tag": "libecap",
+    "preprocessed_sha256": "31675a035cbe64386b15d42515fa469bec9be8ad877f26d9e88480ac2d59834a",
+    "release": "1",
+    "sha256": "577fc919a841fb2086d791058480534df82777c081b2edf08e61a1d4358d4b31",
+    "summary": "Библиотека eCAP для интеграции с прокси-серверами и другими сетевыми приложениями / eCAP library for integration with proxy servers and other network applications",
+    "url": "http://www.e-cap.org",
+    "version": "1.0.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.e-cap.org"
+    ]
+  }
+}
